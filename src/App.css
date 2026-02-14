@@ -1,0 +1,260 @@
+/* ===== General ===== */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.7;
+  color: #1a1a1a;
+  background-color: #fdfaf6;
+  scroll-behavior: smooth;
+}
+
+/* Smooth transitions everywhere */
+* {
+  transition: all 0.3s ease;
+}
+
+/* ===== Links ===== */
+a {
+  text-decoration: none;
+  color: #1a1a1a;
+  position: relative;
+}
+
+a:hover {
+  color: #f08a5d;
+}
+
+/* ===== Header / Navigation ===== */
+header {
+  background-color: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 18px 0;
+  margin: 0;
+  gap: 35px;
+}
+
+nav a {
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background-color: #f08a5d;
+  transition: 0.3s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* ===== Home Section ===== */
+#home {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(120deg, #f08a5d, #b83b5e);
+  color: #fff;
+  padding: 0 20px;
+}
+
+#home h1 {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  animation: fadeUp 1s ease forwards;
+}
+
+#home p {
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+  max-width: 600px;
+  animation: fadeUp 1.3s ease forwards;
+}
+
+.btn,
+#home a {
+  padding: 14px 35px;
+  background-color: #fff;
+  color: #f08a5d;
+  border-radius: 30px;
+  font-weight: 600;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+#home a:hover {
+  background-color: #f08a5d;
+  color: #fff;
+  transform: translateY(-5px);
+}
+
+/* ===== Sections ===== */
+section {
+  padding: 100px 20px;
+  max-width: 1000px;
+  margin: auto;
+  animation: fadeIn 1s ease forwards;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 50px;
+  color: #333;
+  font-size: 2.2rem;
+  position: relative;
+}
+
+section h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background-color: #f08a5d;
+  display: block;
+  margin: 15px auto 0;
+  border-radius: 5px;
+}
+
+/* ===== Project Cards ===== */
+.project-card {
+  background: #ffffff;
+  padding: 30px;
+  margin: 30px 0;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+.project-card h3 {
+  margin-top: 0;
+  color: #f08a5d;
+  font-size: 1.4rem;
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 12px;
+  margin-right: 12px;
+  padding: 8px 18px;
+  border-radius: 20px;
+  background-color: #f08a5d;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.project-card a:hover {
+  background-color: #b83b5e;
+}
+
+/* ===== Skills ===== */
+#skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  gap: 18px;
+}
+
+#skills li {
+  background: linear-gradient(135deg, #f08a5d, #b83b5e);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 500;
+}
+
+#skills li:hover {
+  transform: scale(1.1);
+}
+
+/* ===== Contact ===== */
+#contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 500px;
+  margin: auto;
+}
+
+#contact input,
+#contact textarea {
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 1rem;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+  outline: none;
+  border-color: #f08a5d;
+  box-shadow: 0 0 0 3px rgba(240, 138, 93, 0.2);
+}
+
+#contact button {
+  background-color: #f08a5d;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#contact button:hover {
+  background-color: #b83b5e;
+  transform: translateY(-3px);
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 25px;
+  background-color: #f1f1f1;
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 60px;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
